@@ -1,12 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Editor de Imagenes</title>
+    <title>Editor de Imágenes</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <header>
+        <h1>Editor de Imágenes</h1>
+        <p>Edita tus fotos de forma sencilla</p>
+    </header>
+
+    <main>
+
+        <section class="editor">
+            <!--input para subir una imagen a la web-->
+            <label for="inputImagen">Elige una imagen</label>
+            <input type="file" id="inputImagen" accept="image/*">
+
+            <!--Lienzo donde se previsualizará la imagen-->
+            <canvas id="lienzo"></canvas>
+        </section>
+
+        <section class="ajustes">
+            <!--inputs para edicion de brillo y contraste-->
+            <label for="brillo">Brillo</label>
+            <input type="range" id="brillo" min="-100" max="100" value="0">
+
+            <label for="contraste">Contraste</label>
+            <input type="range" id="contraste" min="-100" max="100" value="0">
+        </section>
+
+        <section class="botones">
+            <!--Botones restablecer y descargar-->
+            <button type="button" id="btnRestablecer" disabled>Restablecer</button>
+            <button type="button" id="btnDescargar" disabled>Descargar</button>
+        </section>
+    </main>
     
+    <footer>
+        <p>&copy; 2026 Editor de Imágenes</p>
+    </footer>    
+
 </body>
 </html>

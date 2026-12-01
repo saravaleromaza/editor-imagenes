@@ -1,6 +1,6 @@
 # Editor de imágenes
 
-Página web que permite subir una imagen, ajustar su brillo y contraste a nivel de píxel y descargar el resultado. Es una prueba técnica para Fractal Manifold.
+Página web que permite subir una imagen, ajustar su brillo y contraste a nivel de píxel y descargar el resultado.
 
 ## Funcionalidades
 
